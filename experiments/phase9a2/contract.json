@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "title": "Phase 9A.2 symmetric two-path neutral mediator",
+  "frozen_phase9A_commit": "2aceb0e",
+  "frozen_phase9A_git_blobs": {
+    "docs/research/phase9/README.md": "c3657f4171b056124c81dcb0fb7d115b965e7aa1",
+    "experiments/phase9/contract.json": "d44f5cd79a3200a0eb125b9895284a9e7c8556f5",
+    "experiments/phase9/neutral_link.py": "32f60171aef2a3efe589d0c51f9b832900aa8b38",
+    "experiments/phase9/run_phase9a_neutral_link.py": "fa8ea4827352243f59aa65a74c8910e11b54fd83",
+    "experiments/phase9/test_neutral_link.py": "fd766e5661c8015004fb379480d499fedf3a6215",
+    "results/phase9/neutral_link_audit.json": "bcaeed8fe579bb7c6ae284fa04a62d923ef91529"
+  },
+  "parameters": {"Delta_plus": 1.0, "Delta_minus": 1.0, "lambda_plus": 0.4, "lambda_minus": -0.4, "Omega_values": [0.0, 0.07], "vR_over_vL": 0.8, "minus_amplitude_ratio": 1.0, "minus_right_phase": -1.0},
+  "preflight_v": [0.02, 0.01],
+  "convergence_v": [0.08, 0.04, 0.02, 0.01, 0.005],
+  "fit_tail_points": 3,
+  "controls": {"phase_removed": {"minus_right_phase": 1.0}, "lambda_zero": {"lambda_plus": 0.0, "lambda_minus": 0.0}, "unequal_amplitudes": {"minus_amplitude_ratio": 0.9}, "asymmetric_detuning": {"Delta_minus": 1.1}, "exchange_broken_same_lambda": {"lambda_minus": 0.4}},
+  "tolerances": {"algebra": 1e-12, "reconstruction": 1e-11, "fit_floor": 1e-12, "signal_floor": 1e-10, "projection_min": 0.95, "order2": [1.85, 2.15], "order4": [3.75, 4.25], "RG_order2": [1.75, 2.25], "smallest_v_RG_max": 0.01, "preflight_error_ratio": [12.0, 20.0]},
+  "norm": "spectral/operator 2-norm, all cases at fixed Delta and fixed Omega; no correlated Omega(v) tuning",
+  "principal_G": "G_L=(-1)^nL*tau_x and G_R=(-1)^nR*tau_x, identity on both mediators",
+  "principal_RG": "max_i ||W^dag[H,G_i]W|| / |t_odd|; null if signal below floor",
+  "auxiliary_symmetry": "Gtilde_L=G_L*(-1)^(n_plus+n_minus)*exchange, Gtilde_R=G_R*exchange; never substituted into principal RG",
+  "three_level_audit": "C=Gtilde_R constructed as 32D matrix with explicit action tests; all 64 Pauli parities under C0 classified; epsilon_bare, epsilon_SW_dressed through order2, and exact canonical dressed commutators and ratios fitted separately. No parameter adjustment.",
+  "gate": "Per Omega: odd order2, even and both onsite odd order>=4 or below floor, projected commutator order>=4 or below floor, RG tending to zero as v^2 or certified algebraic zero. Finite points alone are not a thermodynamic proof.",
+  "sequence": "Analytical derivation first; preflight exact/SW agreement before registered convergence and controls. Stop on numerical preflight failure.",
+  "seed": null,
+  "seed_reason": "deterministic dense ED and predetermined perturbative series; no search or optimization",
+  "scope": "Isolated microscopic 32D block only. No lattice, Phase 9B, protected-code or non-Abelian claim. Phase 9A files are immutable."
+}
