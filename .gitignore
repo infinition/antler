@@ -48,6 +48,8 @@ experiments/phase4_1/run_phase5_braid_algebra.py
 !experiments/phase7/**
 !experiments/phase8c/
 !experiments/phase8c/**
+!experiments/phase9/
+!experiments/phase9/**
 experiments/**/__pycache__/
 *.py[cod]
 
@@ -77,6 +79,8 @@ experiments/**/__pycache__/
 !results/phase7/**
 !results/phase8c/
 !results/phase8c/**
+!results/phase9/
+!results/phase9/**
 results/raw/
 results/generated/
 *.log
@@ -89,6 +93,9 @@ results/generated/
 !docs/*.md
 !docs/public/
 !docs/public/**
+!docs/research/
+!docs/research/phase9/
+!docs/research/phase9/**
 !paper/
 !paper/**
 paper/**/__pycache__/

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "candidate": "single positively detuned charge-one hard-core mediator with neutral two-level detuning",
+  "resources": ["hard-core matter bL,bR of charge 1", "hard-core mediator m of charge 1", "neutral tau of charge 0", "density coupling lambda*n_m*tau_z", "neutral field -Omega*tau_x", "real unconditioned tunnelling vL,vR"],
+  "excluded_resources": ["counterterms", "Gauss penalty", "direct dressed hopping", "postselection", "extra mediators", "Floquet drives"],
+  "parameters": {"Delta": 1.0, "lambda": 0.4, "Omega_values": [0.0, 0.07], "v_scales": [0.08, 0.04, 0.02, 0.01], "vR_over_vL": 0.8},
+  "controls": {"lambda": [0.0, -0.4], "disconnected_vR": 0.0},
+  "tolerances": {"algebra_absolute": 1e-12, "reconstruction_absolute": 1e-11, "signal_floor": 1e-10, "pauli_fit_floor": 1e-12, "scaling_order2": [1.9, 2.1], "scaling_order4": [3.8, 4.2], "smallest_v_relative_SW_error_max": 0.01, "minimum_projection_singular_value": 0.95, "gauss_relative_to_odd_max": 1e-10, "bare_over_odd_max": 0.1},
+  "norm": "spectral/operator 2-norm throughout; coefficients use normalized Hilbert-Schmidt traces",
+  "fit": "log-log least squares of all four registered v values at fixed Delta, lambda, Omega and vR/vL; null below floor",
+  "seed": null,
+  "seed_reason": "deterministic full dense matrices and registered parameter enumeration; no stochastic search",
+  "gate_order": ["9A: neutral conditional term, full-N algebra, exact downfold, independent SW and convergence", "architecture: standard endpoint Gauss generators and suppression of ALL same-order violations", "9B: one and two dressed ANTLER links", "9C: protected code search", "9D: physical defects", "9E: two exchanges and braid audit"],
+  "stop_rule": "Classify this candidate as a documented negative symmetry control before tiling or dynamics if the architecture gate fails, even when the odd conditional term is present. This does not close Phase 9. Do not optimize, scan or silently add resources to repair it.",
+  "user_steering": "Finish exact diagonalization, independent SW, exhaustive parasitic-term and projected Gauss audits. Do not start 9B. A possible symmetric two-virtual-path architecture is reserved for a subsequent decision.",
+  "claim_boundary": "This is an explicitly extended microscopic toy Hamiltonian, not a derivation from the frozen ANTLER resources, hardware realization, gauge field, protected code, twist or non-Abelian braid."
+}
