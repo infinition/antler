@@ -1,4 +1,4 @@
-# Phase 9A.2 — résultat du lien neutre à deux chemins
+# Phase 9A.2 : résultat du lien neutre à deux chemins
 
 ## Décision
 

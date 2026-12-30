@@ -1,4 +1,4 @@
-# Phase 9A — lien neutre à un médiateur : contrôle négatif de symétrie
+# Phase 9A : lien neutre à un médiateur, contrôle négatif de symétrie
 
 ## Décision
 

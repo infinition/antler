@@ -1,4 +1,4 @@
-# Phase 9A.2 — dérivation et contrat antérieurs aux calculs
+# Phase 9A.2 : dérivation et contrat antérieurs aux calculs
 
 Le contrôle 9A à un médiateur est gelé au commit 2aceb0e.
 Cette branche indépendante ne l'importe ni ne le modifie.
